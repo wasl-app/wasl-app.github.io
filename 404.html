@@ -33,7 +33,7 @@
 (function () {
   var p = location.pathname;
   try { p = decodeURIComponent(p); } catch (e) {}
-  var sv = p.match(/^\/s\/((?:quran|hadith|books|ocr|speech|background|video|pdf|convert|metadata|qr|translate|fatwa|rename)(?:\/[1-9][0-9]{0,9}){0,2})\/?$/);
+  var sv = p.match(/^\/s\/((?:quran|hadith|books|ocr|speech|background|video|pdf|convert|metadata|qr|translate|fatwa|rename|dict|tarajim|dates|cut|scan|join)(?:\/[1-9][0-9]{0,9}){0,2})\/?$/);
   if (sv) {
     window.waslService = 'wasl://s/' + sv[1];
     return;
